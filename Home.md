@@ -6,7 +6,6 @@
     - [x] JS SDK
       - [x] Chrome 
       - [ ] Firefox
-    - [x] Flutter SDK
 
 </details>
 
